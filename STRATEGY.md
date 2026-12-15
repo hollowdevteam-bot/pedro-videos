@@ -5,7 +5,9 @@
   recent ones in category, style, hook, structure, palette and title pattern (rules in PIPELINE.md §2).
 - Privacy of new videos: public
 - Language: English. Voices: rotate through the whole pool in PIPELINE.md §4 (no voice repeated within 6 videos).
-- Abracadabrax (paid AI footage): off. Use only if the owner switches this to "on".
+- **No paid services, ever** (owner's decision 2026-12-15: no budget). Do NOT use Creative Claw, Abracadabrax,
+  ElevenLabs, VideoDB or any tool that spends credits or money, even if its tools are available in the session.
+  Voices: Kokoro only (free, local). Pictures and music: drawn and synthesised in code only.
 
 ## Phase
 - Phase 1 – exploration (until 20 public videos are at least 48 h old): rotate categories evenly,
