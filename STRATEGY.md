@@ -1,7 +1,7 @@
 # Strategy – FactsFromPedro
 
 ## Settings
-- Rhythm: 2 Shorts per day (slot A afternoon, slot B evening), never more. Every video must differ from the
+- Rhythm: 2 Shorts per day (slot A 10:00–14:00, slot B 18:30–21:00), never more. Every video must differ from the
   recent ones in category, style, hook, structure, palette and title pattern (rules in PIPELINE.md §2).
 - Privacy of new videos: public
 - Language: English. Voices: rotate through the whole pool in PIPELINE.md §4 (no voice repeated within 6 videos).

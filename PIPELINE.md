@@ -1,7 +1,7 @@
 # FactsFromPedro – daily Short pipeline
 
 One run = one YouTube Short (English, vertical 1080x1920, 20–45 s), published through Metricool.
-Two runs per day (two scheduled tasks): **slot A** goes live in the afternoon, **slot B** in the evening.
+Two runs per day (two scheduled tasks): **slot A** goes live late morning / midday (10:00–14:00), **slot B** in the evening (18:30–21:00).
 Read `STRATEGY.md` and `log.json` first. Update both at the end of the run and push.
 
 ## 0. Setup (fresh workspace)
@@ -82,7 +82,8 @@ Read `STRATEGY.md` and `log.json` first. Update both at the end of the run and p
 - Save to `videos/YYYY-MM-DD-slug.mp4`, commit, push to `main`.
 - Public URL: `https://raw.githubusercontent.com/hollowdevteam-bot/pedro-videos/main/videos/<file>`.
 - Time: first call `getScheduledPosts` for today and tomorrow. Today's slots:
-  slot A = best hour between 14:00 and 17:00; slot B = best hour between 18:30 and 21:00
+  slot A = best hour between 10:00 and 14:00 (on Wednesdays and Sundays: between 10:00 and 10:30, to leave room
+  for the long video); slot B = best hour between 18:30 and 21:00
   (from `getBestTimeToPostByNetwork`, youtube, Europe/Brussels). Take this run's slot if it is free and at least
   90 minutes away; otherwise the other free slot today; otherwise the first free slot tomorrow.
   Never more than TWO Shorts on one day.
