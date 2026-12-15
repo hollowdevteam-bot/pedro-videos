@@ -6,7 +6,7 @@ voice = sys.argv[3] if len(sys.argv) > 3 else "af_heart"
 speed = float(sys.argv[4]) if len(sys.argv) > 4 else 1.08
 out = {}
 for key, text in lines.items():
-    s, sr = k.create(text, voice=voice, speed=speed, lang="en-us")
+    s, sr = k.create(text, voice=voice, speed=speed, lang=("en-gb" if voice.startswith("b") else "en-us"))
     sf.write(f"{sys.argv[2]}/{key}.wav", s, sr)
     out[key] = round(len(s) / sr, 2)
 print(json.dumps(out))
