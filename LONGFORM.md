@@ -1,4 +1,4 @@
-# Weekly long video (Sunday)
+# Long video – every Wednesday and Sunday
 
 Goal: watch hours (the other path to the YouTube Partner Program) and much higher ad revenue per view than Shorts.
 
@@ -26,8 +26,10 @@ Goal: watch hours (the other path to the YouTube Partner Program) and much highe
   with identical settings and join them with the concat demuxer (`-c copy`). Check stills before the full render.
 
 ## Publish
-- Sunday, best hour from `getBestTimeToPostByNetwork` (youtube) between 15:00 and 19:00, at least 3 h away from that
-  day's Shorts. youtubeData: type "video", privacy from STRATEGY.md, category EDUCATION, madeForKids false,
+- Same day (Wednesday or Sunday), at the best hour from `getBestTimeToPostByNetwork` (youtube) between 12:00 and
+  13:30, and at least 90 minutes before/after any Short already scheduled that day (check `getScheduledPosts`). If the
+  render finishes too late for that window, publish at the first free time at least 90 minutes from any Short.
+- Never repeat the theme of the previous long video; alternate categories between Wednesday and Sunday. youtubeData: type "video", privacy from STRATEGY.md, category EDUCATION, madeForKids false,
   isAiGeneratedContent false (unless realistic AI footage), 8–12 tags.
 - Description: 2-3 sentence summary, **chapters with timestamps** (first one 0:00), sources list (one line per fact
   group), 3 hashtags.
