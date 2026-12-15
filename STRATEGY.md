@@ -22,5 +22,7 @@ food science · physics & illusions · history of words/things · geography oddi
 ## What works (update from the data, with dates)
 - 2026-12-15: no usable numbers yet. Metricool lists 7 channel videos posted outside this pipeline (6-13 Dec: WW1/WW2/army stories, two "What if" Earth/Moon videos) with empty view fields; channel at 3 subscribers. Avoid repeating those topics (war themes are also off-limits here).
 
+- 2026-12-15 (slot B): the two runs of the same day can overlap; slot B must re-read log.json right before rendering and again before scheduling, so the slot A entry is not missed.
+
 ## What does not work
 - (no data yet)
