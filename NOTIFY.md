@@ -21,3 +21,16 @@ Each run:
 4. Commit and push `milestones.json` only if it changed (pull --rebase first).
 5. Numbers come only from Metricool. Never send an estimate. If the data is missing, send nothing.
 6. If sending fails, do not retry more than once; mention it in the run's final message.
+
+## Monetisation watch (every run, after the milestones)
+Metricool has no "monetised yes/no" flag, so watch the money signals instead:
+- Daily series of YTEV03 (revenue) and YTEV02 (video views) for the last 10 days, and YTVV16 (monetized playbacks).
+- **First revenue**: the first time any revenue > 0 appears, set `monetisation.seen = true` in milestones.json and send
+  `💰 Première monétisation détectée : la chaîne génère des revenus !`
+- **Possible loss**: only when `monetisation.seen` is true. If the last 3 complete days (Metricool data often lags
+  2–3 days, so ignore the most recent 2 days) all show revenue = 0 while views were ≥ 1 000 on each of those days,
+  send ONCE `🚨 ALERTE monétisation : 0 revenu depuis 3 jours alors que la chaîne fait des vues. Vérifiez YouTube
+  Studio > Monétisation et vos e-mails YouTube.` and set `monetisation.alert_sent` to the date. Send it again
+  only after revenue has come back (> 0) and then disappeared again.
+- **Recovery**: if revenue comes back after an alert, send `✅ Les revenus sont revenus.` and clear `alert_sent`.
+- Never claim the channel IS demonetised: say what the numbers show and point to YouTube Studio.
