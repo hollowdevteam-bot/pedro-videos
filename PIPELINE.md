@@ -61,6 +61,21 @@ Read `STRATEGY.md` and `log.json` first. Update both at the end of the run and p
 - Time the picture to the line durations.
 
 ## 5. Picture (original for each video – this is what keeps the channel monetisable)
+**Preferred engine: animation-studio** (vendored in `tools/animation-studio`, MIT licence, free, offline).
+Read `tools/animation-studio/SKILL.md` and the references it points to, then follow its workflow:
+- Scaffold: `node tools/animation-studio/scripts/new-project.js /tmp/<slug> --format 9:16` (16:9 for long videos),
+  then work inside that folder. Write `score.js`, `song.js`, `film.js` fresh for each video; vary the look with
+  `STYLE` ('paper','flat','pixel','chalk','neon','watercolor') and rotate it like the visual styles below.
+- Voice: generate the narration with `tools/say.py` (Kokoro, voice rotation of §4), then load the wav lines as the
+  voice track in `song.js` (`MIX.loadAudio`), placed at the times written in `score.js`; duck the music under it.
+  Words on screen with `Subs.draw` (karaoke or pop captions).
+- Characters: build fresh characters, animals or objects with faces from `Ch.*` / `G.*` for each video.
+  **Never use the starter's default orange mascot** (it resembles another company's mascot) or any real brand.
+- Review with `render.js stills` / `sheet` / `qa`, then `song.js`, `render.js video`, `mux`, `check`, `verify`.
+  Use LUFS=-14. Copy the final `out/<slug>.mp4` to `videos/`.
+- If the engine fails (missing Chrome/Node 22, render error), fall back to the cairo method below and say so in
+  the report.
+Fallback (cairo):
 - Draw with cairo (see `examples/octopus_render.py` for helpers: easing, text with shadow/box, pipe to ffmpeg).
 - Each video gets its own illustration/diagram made for the topic, not just text on a background.
 - Rotate the visual style; never use the same style 3 days in a row. Styles to rotate:

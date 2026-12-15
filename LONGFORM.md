@@ -22,6 +22,7 @@ Goal: watch hours (the other path to the YouTube Partner Program) and much highe
   the thumbnail, publish without it and tell the owner to verify the channel at youtube.com/verify).
 
 ## Rendering on 2 CPU cores
+- Prefer animation-studio in 16:9 (PIPELINE.md §5); render with `--draft` for reviews, full resolution once.
 - Draw each fact scene once per frame with cairo but keep static layers cached; render scenes to separate mp4 files
   with identical settings and join them with the concat demuxer (`-c copy`). Check stills before the full render.
 
