@@ -23,6 +23,16 @@ food science · physics & illusions · history of words/things · geography oddi
 - 2026-12-15: no usable numbers yet. Metricool lists 7 channel videos posted outside this pipeline (6-13 Dec: WW1/WW2/army stories, two "What if" Earth/Moon videos) with empty view fields; channel at 3 subscribers. Avoid repeating those topics (war themes are also off-limits here).
 
 - 2026-12-15 (slot B): the two runs of the same day can overlap; slot B must re-read log.json right before rendering and again before scheduling, so the slot A entry is not missed.
+- 2026-12-15 21:24 (owner's YouTube Studio, early, NOT conclusive): octopus Short 1.1K views after ~6 h vs
+  Point Nemo 58 (~4 h) and jeans pocket 39 (<1 h). Hypotheses to test, not rules yet:
+  1. an expressive character/animal on screen from frame 1 (eyes, face, movement) stops the scroll better than
+     objects, maps or diagrams;
+  2. animals as a category;
+  3. motion in the very first frame (no static, poster-like opening);
+  4. simple question-style titles about something familiar ("Why X hate Y").
+  Until 20 videos are in: keep rotating categories, but give every video, whatever its topic, a lively animated
+  focal subject in the first second (a creature, or an object given eyes and motion – drawn fresh each time, never
+  a recurring mascot), and make sure the first frame already moves. Re-check after 48 h of data.
 
 ## What does not work
 - (no data yet)
