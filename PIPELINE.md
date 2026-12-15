@@ -52,7 +52,13 @@ Read `STRATEGY.md` and `log.json` first. Update both at the end of the run and p
 ## 4. Voice
 - `lines.json` = {"l1": "...", "l2": "..."} one key per sentence.
 - `python3 tools/say.py lines.json OUTDIR af_heart` → wav per line (24 kHz) and prints durations.
-- Voice by slot: slot A `af_heart`, slot B `am_michael` (two distinct narrators). Time the picture to the durations.
+- **Vary the narrator as much as possible.** Voice pool (Kokoro, best quality first):
+  af_heart, af_bella, af_nicole, af_kore, af_sarah, af_aoede (US female) · am_michael, am_fenrir, am_puck (US male) ·
+  bf_emma (UK female) · bm_george, bm_fable (UK male).
+  Pick a voice NOT used in the last 6 videos, and alternate female/male from one video to the next.
+  Vary the speed between 1.00 and 1.12 to fit the tone. Record `voice` in log.json.
+  Check the generated lines (durations plausible, no empty or clipped file) before using them.
+- Time the picture to the line durations.
 
 ## 5. Picture (original for each video – this is what keeps the channel monetisable)
 - Draw with cairo (see `examples/octopus_render.py` for helpers: easing, text with shadow/box, pipe to ffmpeg).

@@ -4,7 +4,7 @@
 - Rhythm: 2 Shorts per day (slot A afternoon, slot B evening), never more. Every video must differ from the
   recent ones in category, style, hook, structure, palette and title pattern (rules in PIPELINE.md §2).
 - Privacy of new videos: public
-- Language: English. Voices: af_heart (slot A), am_michael (slot B).
+- Language: English. Voices: rotate through the whole pool in PIPELINE.md §4 (no voice repeated within 6 videos).
 - Abracadabrax (paid AI footage): off. Use only if the owner switches this to "on".
 
 ## Phase
