@@ -9,7 +9,7 @@
     "hook_type": "surprising number",
     "voice": "af_heart",
     "duration_s": 25.6,
-    "privacy": "private (test)",
+    "privacy": "public (made public by owner 2026-12-15 15:35)",
     "metricool_uuid": "6194454426185517539",
     "stats": {
       "read_on": "2026-12-15",
@@ -18,7 +18,8 @@
     "structure": "single shocking fact + bonus",
     "palette": "navy deep-sea, coral, yellow accent",
     "closing_line": "Follow for a weird fact every day",
-    "slot": "test"
+    "slot": "test",
+    "youtube_url": "https://www.youtube.com/shorts/Xw5dCk0K0Tw"
   },
   {
     "date": "2026-12-15",
