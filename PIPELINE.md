@@ -1,0 +1,79 @@
+# FactsFromPedro – daily Short pipeline
+
+One run = one YouTube Short (English, vertical 1080x1920, 20–45 s), published through Metricool.
+Read `STRATEGY.md` and `log.json` first. Update both at the end of the run and push.
+
+## 0. Setup (fresh workspace)
+- Clone this repo if it is not already in the workspace (attach `hollowdevteam-bot/pedro-videos` with push access if needed).
+- `bash tools/setup.sh` (installs kokoro-onnx, soundfile, cairocffi; downloads the voice model to /tmp/kokoro).
+- Metricool brand: `blogId` / `brandId` = **8925747**, timezone **Europe/Brussels**, YouTube channel FactsFromPedro.
+
+## 1. Read the stats and update the log (every run)
+- `getAnalyticsDataByMetrics` brandId 8925747, last 30 days, metrics:
+  YTVP02 (date), YTVP17 (title), YTVP06 (views), YTVP08 (avg view duration), YTVP09 (likes),
+  YTVP11 (comments), YTVP12 (shares); plus YTEV05 (subscribers gained) and YTEV01 (subscribers).
+- Match rows to `log.json` entries by title and write the numbers into each entry's `stats` (with the date read).
+- Judge a video only once it is at least 48 h old. Score = views × (avg view duration ÷ video duration).
+  Shares and comments are tie-breakers.
+- Never invent numbers. If the API returns nothing, write that and carry on.
+- Update the "What works" section of `STRATEGY.md` when the data says something new.
+
+## 2. Pick today's topic
+- Follow the phase and weights in `STRATEGY.md`.
+- Never repeat a topic already in `log.json`. Avoid two videos in a row from the same category.
+- Allowed: settled, verifiable facts (animals, space, human body *as biology trivia*, inventions & everyday objects,
+  earth & weather, food science, physics, history of things/words, geography oddities).
+- Not allowed: news, politics, religion, wars/tragedies, health or medical advice, drugs, money/investing advice,
+  real private people, content aimed at children, anything gory or distressing, conspiracy theories.
+- Verify every fact with web search against at least two reliable sources (encyclopedias, universities,
+  museums, NASA/NOAA, peer-reviewed). If it does not hold up, pick another topic. Keep the main source URL.
+
+## 3. Script (use the `social-media-skills:youtube-shorts` and `hook-writer` skills)
+- 55–110 words of narration. First line = the hook, said within the first 1.5 s, true and specific.
+- One idea, one surprising payoff, optional "bonus" fact, end with a short loop-friendly line or
+  "Follow for a weird fact every day" (vary the closing line).
+- Write it fresh for each video. No fixed sentence template reused across videos.
+
+## 4. Voice
+- `lines.json` = {"l1": "...", "l2": "..."} one key per sentence.
+- `python3 tools/say.py lines.json OUTDIR af_heart` → wav per line (24 kHz) and prints durations.
+- Main voice `af_heart`. Time the picture to these durations.
+
+## 5. Picture (original for each video – this is what keeps the channel monetisable)
+- Draw with cairo (see `examples/octopus_render.py` for helpers: easing, text with shadow/box, pipe to ffmpeg).
+- Each video gets its own illustration/diagram made for the topic, not just text on a background.
+- Rotate the visual style; never use the same style 3 days in a row. Styles to rotate:
+  cartoon illustration, clean infographic/diagram, blueprint/technical drawing, paper-cutout collage,
+  kinetic typography with icons, retro/vintage poster, night-sky/space glow, data comparison bars.
+- Big readable captions synced with the voice (60–150 px). Keep text and key visuals inside the safe zone:
+  x 60–1020, y 250–1500 (YouTube's buttons and title cover the bottom and right edges).
+- 30 fps, H.264 CRF 20, `-preset veryfast`, yuv420p.
+- Before the full render: draw 5–6 stills at the busiest moments, make a contact sheet, LOOK at it and fix
+  overlaps, cut-off text and empty frames.
+
+## 6. Sound
+- Mix narration + soft original music (synthesised, as in `examples/octopus_audio.py`) ducked under the voice
+  + a few sound effects that fit the topic. No copyrighted music.
+- `bash tools/finish.sh video.mp4 mix.wav final.mp4` (mux + loudness -14 LUFS).
+- Check: duration 20–45 s; extract 3 frames from the final file and look at them.
+
+## 7. Publish
+- Save to `videos/YYYY-MM-DD-slug.mp4`, commit, push to `main`.
+- Public URL: `https://raw.githubusercontent.com/hollowdevteam-bot/pedro-videos/main/videos/<file>`.
+- Time: call `getBestTimeToPostByNetwork` (youtube, today, Europe/Brussels) and take the best hour that is
+  at least 90 minutes from now; if none is left today, take tomorrow's best hour. At most ONE Short per day:
+  check `getScheduledPosts` first and skip publishing if one is already scheduled for that day.
+- `createScheduledPost` with providers youtube and youtubeData:
+  `{"title": "<≤60 chars, curiosity, true>", "type": "short", "privacy": "<from STRATEGY.md>",
+    "tags": [5–8 tags], "category": "EDUCATION" (or SCIENCE_TECHNOLOGY / PETS_ANIMALS when better),
+    "madeForKids": false, "isAiGeneratedContent": false}`
+  Set `isAiGeneratedContent` to true only if the video contains realistic AI-generated footage.
+  Description: 2–4 sentences that add value beyond the video, "Source: <url>", 3–5 hashtags incl. #shorts.
+- Add an entry to `log.json` (same fields as the first entry). Commit and push.
+
+## 8. Housekeeping & report
+- Delete video files in `videos/` older than 7 days that are already published (Metricool keeps its own copy).
+- End with a short message to the user (French): today's video (title, topic, time), a one-line stats summary,
+  and anything that needs them. On Mondays, a fuller weekly report: best/worst videos, what changed in the strategy.
+- If something fails (Metricool error, push refused, render broken), do not publish a broken video: report the
+  problem clearly to the user instead.
