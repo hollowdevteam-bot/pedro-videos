@@ -85,9 +85,12 @@ Read `STRATEGY.md` and `log.json` first. Update both at the end of the run and p
   slot A = best hour between 14:00 and 17:00; slot B = best hour between 18:30 and 21:00
   (from `getBestTimeToPostByNetwork`, youtube, Europe/Brussels). Take this run's slot if it is free and at least
   90 minutes away; otherwise the other free slot today; otherwise the first free slot tomorrow.
-  Never more than TWO Shorts on one day, and keep at least 3 hours between two Shorts.
-  On Wednesdays and Sundays a long video goes out around 12:00–13:30 (LONGFORM.md): keep every Short at least
-  90 minutes away from it.
+  Never more than TWO Shorts on one day.
+  **Spacing rule (owner's request): at least 3 hours between ANY two public videos on the channel**, whatever
+  their type (Short, long video, a video the owner made public by hand). Check `getScheduledPosts` for the
+  previous and the same day, including already PUBLISHED posts, and count every one of them. If this run's slot
+  cannot respect 3 hours, move to the next time that does (even later in the evening, at most 22:30), or to
+  tomorrow. Never override this rule, even in a special run.
 - `createScheduledPost` with providers youtube and youtubeData:
   `{"title": "<≤60 chars, curiosity, true>", "type": "short", "privacy": "<from STRATEGY.md>",
     "tags": [5–8 tags], "category": "EDUCATION" (or SCIENCE_TECHNOLOGY / PETS_ANIMALS when better),
