@@ -20,7 +20,7 @@ animals · space · human body (biology trivia) · inventions & everyday objects
 food science · physics & illusions · history of words/things · geography oddities
 
 ## What works (update from the data, with dates)
-- (no data yet)
+- 2026-12-15: no usable numbers yet. Metricool lists 7 channel videos posted outside this pipeline (6-13 Dec: WW1/WW2/army stories, two "What if" Earth/Moon videos) with empty view fields; channel at 3 subscribers. Avoid repeating those topics (war themes are also off-limits here).
 
 ## What does not work
 - (no data yet)

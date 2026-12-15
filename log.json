@@ -1,20 +1,49 @@
 [
-  {
-    "date": "2026-12-15",
-    "file": "videos/2026-12-15-octopus-3-hearts.mp4",
-    "title": "Why Octopuses Hate Swimming 🐙 #shorts",
-    "topic": "octopus has 3 hearts, body heart stops when swimming, blue copper blood",
-    "category": "animals",
-    "visual_style": "cartoon illustration, deep-sea navy background, x-ray hearts, ECG strip",
-    "hook_type": "surprising number",
-    "voice": "af_heart",
-    "duration_s": 25.6,
-    "privacy": "private (test)",
-    "metricool_uuid": "6194454426185517539",
-    "stats": {},
-    "structure": "single shocking fact + bonus",
-    "palette": "navy deep-sea, coral, yellow accent",
-    "closing_line": "Follow for a weird fact every day",
-    "slot": "test"
-  }
+ {
+  "date": "2026-12-15",
+  "file": "videos/2026-12-15-octopus-3-hearts.mp4",
+  "title": "Why Octopuses Hate Swimming 🐙 #shorts",
+  "topic": "octopus has 3 hearts, body heart stops when swimming, blue copper blood",
+  "category": "animals",
+  "visual_style": "cartoon illustration, deep-sea navy background, x-ray hearts, ECG strip",
+  "hook_type": "surprising number",
+  "voice": "af_heart",
+  "duration_s": 25.6,
+  "privacy": "private (test)",
+  "metricool_uuid": "6194454426185517539",
+  "stats": {
+   "read_on": "2026-12-15",
+   "note": "not yet published (scheduled 15:10 private); no YouTube row"
+  },
+  "structure": "single shocking fact + bonus",
+  "palette": "navy deep-sea, coral, yellow accent",
+  "closing_line": "Follow for a weird fact every day",
+  "slot": "test"
+ },
+ {
+  "date": "2026-12-15",
+  "file": "videos/2026-12-15-point-nemo.mp4",
+  "title": "The Closest Humans Here Are Astronauts 🚀",
+  "topic": "Point Nemo: 2,688 km from nearest land, ISS ~400 km up so astronauts often closest humans, pinpointed 1992 by computer, spacecraft graveyard (Mir), Nemo = Latin 'nobody'",
+  "category": "geography oddities",
+  "visual_style": "retro/vintage poster: nautical chart on parchment, compass rose, to-scale ISS diagram, CRT monitor, sinking Mir cross-section, red stamp",
+  "hook_type": "question",
+  "voice": "am_michael",
+  "voice_speed": 1.04,
+  "duration_s": 39.6,
+  "privacy": "public",
+  "metricool_uuid": "-4127981361885724222",
+  "publish_at": "2026-12-15T17:00:00+01:00",
+  "stats": {},
+  "structure": "comparison/scale",
+  "palette": "parchment cream, teal sea, brick red + mustard accent, navy ink",
+  "closing_line": "Now you know where to hide.",
+  "slot": "A",
+  "source": "https://oceanservice.noaa.gov/facts/nemo.html",
+  "sources_extra": [
+   "https://www.guinnessworldrecords.com/world-records/66641-remotest-spot-from-land",
+   "https://www.skyatnightmagazine.com/earth-from-space/point-nemo",
+   "https://explorersweb.com/point-nemo-spacecraft-graveyard/"
+  ]
+ }
 ]
