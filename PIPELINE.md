@@ -1,6 +1,7 @@
 # FactsFromPedro – daily Short pipeline
 
 One run = one YouTube Short (English, vertical 1080x1920, 20–45 s), published through Metricool.
+Two runs per day (two scheduled tasks): **slot A** goes live in the afternoon, **slot B** in the evening.
 Read `STRATEGY.md` and `log.json` first. Update both at the end of the run and push.
 
 ## 0. Setup (fresh workspace)
@@ -18,9 +19,23 @@ Read `STRATEGY.md` and `log.json` first. Update both at the end of the run and p
 - Never invent numbers. If the API returns nothing, write that and carry on.
 - Update the "What works" section of `STRATEGY.md` when the data says something new.
 
-## 2. Pick today's topic
+## 2. Pick today's topic and make it different from everything else
 - Follow the phase and weights in `STRATEGY.md`.
-- Never repeat a topic already in `log.json`. Avoid two videos in a row from the same category.
+- Never repeat a topic already in `log.json`.
+- **No two videos may look or feel alike.** Before writing, list the last 10 entries of `log.json` and choose
+  values for this video so that:
+  - category ≠ the last 2 videos' categories (so the two Shorts of the same day are always different themes);
+  - visual_style not used in the last 4 videos;
+  - hook_type ≠ the last 2 videos';
+  - structure ≠ the last 2 videos'. Structures: single shocking fact · countdown/list of 3 · myth vs truth ·
+    "what would happen if" · comparison/scale · mini-story with a twist · quiz ("guess before the end");
+  - palette (main background + accent colours) ≠ the last 4 videos';
+  - title pattern differs from the last 3 titles (no recurring formula like "Why X ..." every time);
+  - closing line differs from the last 5 videos'.
+  Record all of these fields in the new `log.json` entry. If a choice breaks a rule, change it before
+  writing anything.
+- Do not reuse code layouts: start each picture from a fresh composition (the octopus example is only a
+  reference for helper functions).
 - Allowed: settled, verifiable facts (animals, space, human body *as biology trivia*, inventions & everyday objects,
   earth & weather, food science, physics, history of things/words, geography oddities).
 - Not allowed: news, politics, religion, wars/tragedies, health or medical advice, drugs, money/investing advice,
@@ -37,7 +52,7 @@ Read `STRATEGY.md` and `log.json` first. Update both at the end of the run and p
 ## 4. Voice
 - `lines.json` = {"l1": "...", "l2": "..."} one key per sentence.
 - `python3 tools/say.py lines.json OUTDIR af_heart` → wav per line (24 kHz) and prints durations.
-- Main voice `af_heart`. Time the picture to these durations.
+- Voice by slot: slot A `af_heart`, slot B `am_michael` (two distinct narrators). Time the picture to the durations.
 
 ## 5. Picture (original for each video – this is what keeps the channel monetisable)
 - Draw with cairo (see `examples/octopus_render.py` for helpers: easing, text with shadow/box, pipe to ffmpeg).
@@ -60,9 +75,11 @@ Read `STRATEGY.md` and `log.json` first. Update both at the end of the run and p
 ## 7. Publish
 - Save to `videos/YYYY-MM-DD-slug.mp4`, commit, push to `main`.
 - Public URL: `https://raw.githubusercontent.com/hollowdevteam-bot/pedro-videos/main/videos/<file>`.
-- Time: call `getBestTimeToPostByNetwork` (youtube, today, Europe/Brussels) and take the best hour that is
-  at least 90 minutes from now; if none is left today, take tomorrow's best hour. At most ONE Short per day:
-  check `getScheduledPosts` first and skip publishing if one is already scheduled for that day.
+- Time: first call `getScheduledPosts` for today and tomorrow. Today's slots:
+  slot A = best hour between 14:00 and 17:00; slot B = best hour between 18:30 and 21:00
+  (from `getBestTimeToPostByNetwork`, youtube, Europe/Brussels). Take this run's slot if it is free and at least
+  90 minutes away; otherwise the other free slot today; otherwise the first free slot tomorrow.
+  Never more than TWO Shorts on one day, and keep at least 3 hours between two Shorts.
 - `createScheduledPost` with providers youtube and youtubeData:
   `{"title": "<≤60 chars, curiosity, true>", "type": "short", "privacy": "<from STRATEGY.md>",
     "tags": [5–8 tags], "category": "EDUCATION" (or SCIENCE_TECHNOLOGY / PETS_ANIMALS when better),

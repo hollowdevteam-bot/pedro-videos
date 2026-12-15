@@ -1,13 +1,14 @@
 # Strategy – FactsFromPedro
 
 ## Settings
-- Rhythm: 1 Short per day, never more.
+- Rhythm: 2 Shorts per day (slot A afternoon, slot B evening), never more. Every video must differ from the
+  recent ones in category, style, hook, structure, palette and title pattern (rules in PIPELINE.md §2).
 - Privacy of new videos: public
-- Language: English. Main voice: af_heart.
+- Language: English. Voices: af_heart (slot A), am_michael (slot B).
 - Abracadabrax (paid AI footage): off. Use only if the owner switches this to "on".
 
 ## Phase
-- Phase 1 – exploration (until 14 public videos are at least 48 h old): rotate categories evenly,
+- Phase 1 – exploration (until 20 public videos are at least 48 h old): rotate categories evenly,
   vary hook types (surprising number, "you've been lied to", question, comparison, "what happens if"),
   vary visual styles.
 - Phase 2 – exploitation: about 60 % of videos from the best-scoring category, 25 % from the second,

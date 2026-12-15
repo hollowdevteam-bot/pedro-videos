@@ -11,6 +11,10 @@
     "duration_s": 25.6,
     "privacy": "private (test)",
     "metricool_uuid": "6194454426185517539",
-    "stats": {}
+    "stats": {},
+    "structure": "single shocking fact + bonus",
+    "palette": "navy deep-sea, coral, yellow accent",
+    "closing_line": "Follow for a weird fact every day",
+    "slot": "test"
   }
 ]
