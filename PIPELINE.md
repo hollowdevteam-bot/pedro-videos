@@ -104,7 +104,10 @@ Fallback (cairo):
   Never more than TWO Shorts on one day.
   **Spacing rule (owner's request): at least 3 hours between ANY two public videos on the channel**, whatever
   their type (Short, long video, a video the owner made public by hand). Check `getScheduledPosts` for the
-  previous and the same day, including already PUBLISHED posts, and count every one of them. If this run's slot
+  previous and the same day, including already PUBLISHED posts, and count every one of them. The owner also
+  uploads his own videos directly on YouTube: read today's and yesterday's videos from analytics too
+  (`getAnalyticsDataByMetrics`, YTVP02 date+time, YTVP17 title) and respect the 3-hour gap around them as well.
+  Never copy the owner's own topics; list them in log.json with `"made_by": "owner"` so variety rules count them. If this run's slot
   cannot respect 3 hours, move to the next time that does (even later in the evening, at most 22:30), or to
   tomorrow. Never override this rule, even in a special run.
 - `createScheduledPost` with providers youtube and youtubeData:
