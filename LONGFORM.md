@@ -1,4 +1,4 @@
-# Long video – every Wednesday and Sunday
+# Long video – once a week, every Wednesday
 
 Goal: watch hours (the other path to the YouTube Partner Program) and much higher ad revenue per view than Shorts.
 
@@ -32,11 +32,11 @@ Goal: watch hours (the other path to the YouTube Partner Program) and much highe
   with identical settings and join them with the concat demuxer (`-c copy`). Check stills before the full render.
 
 ## Publish
-- Same day (Wednesday or Sunday), at the best hour from `getBestTimeToPostByNetwork` (youtube) between 13:30 and
+- On Wednesday, at the best hour from `getBestTimeToPostByNetwork` (youtube) between 13:30 and
   15:30, and **at least 3 hours from any other public video** (PIPELINE.md §7 spacing rule; check
-  `getScheduledPosts`, published posts included). On these days Short A goes out 10:00–10:30 and Short B 18:30–21:00.
+  `getScheduledPosts`, published posts included). On Wednesdays Short A goes out 10:00–10:30 and Short B 18:30–21:00.
   If the render finishes too late, publish at the first time that keeps 3 hours from every other video.
-- Never repeat the theme of the previous long video; alternate categories between Wednesday and Sunday. youtubeData: type "video", privacy from STRATEGY.md, category EDUCATION, madeForKids false,
+- Never repeat the theme of the previous long video; alternate categories from one week to the next. youtubeData: type "video", privacy from STRATEGY.md, category EDUCATION, madeForKids false,
   isAiGeneratedContent false (unless realistic AI footage), 8–12 tags.
 - Description: 2-3 sentence summary, **chapters with timestamps** (first one 0:00), sources list (one line per fact
   group), 3 hashtags.

@@ -106,7 +106,7 @@ Fallback (cairo):
 - Save to `videos/YYYY-MM-DD-slug.mp4`, commit, push to `main`.
 - Public URL: `https://raw.githubusercontent.com/hollowdevteam-bot/pedro-videos/main/videos/<file>`.
 - Time: first call `getScheduledPosts` for today and tomorrow. Today's slots:
-  slot A = best hour between 10:00 and 14:00 (on Wednesdays and Sundays: between 10:00 and 10:30, to leave room
+  slot A = best hour between 10:00 and 14:00 (on Wednesdays: between 10:00 and 10:30, to leave room
   for the long video); slot B = best hour between 18:30 and 21:00
   (from `getBestTimeToPostByNetwork`, youtube, Europe/Brussels). Take this run's slot if it is free and at least
   90 minutes away; otherwise the other free slot today; otherwise the first free slot tomorrow.
