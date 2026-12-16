@@ -104,5 +104,61 @@
       "https://coolcosmos.ipac.caltech.edu/ask/50-Does-Venus-really-spin-backwards-",
       "https://spaceplace.nasa.gov/all-about-venus/"
     ]
+  },
+  {
+    "date": "2026-12-16",
+    "format": "long",
+    "file": "videos/2026-12-16-20-animal-facts-long.mp4",
+    "thumbnail": "videos/2026-12-16-20-animal-facts-long-thumb.jpg",
+    "title": "20 Animal Facts That Sound Fake (But Are True)",
+    "topic": "20 verified animal facts in 5 chapters: octopus 3 hearts/blue blood, wood frog freezes, giraffe heart & blood pressure, hummingbird 1,260 bpm; mantis shrimp 12 receptors but poor colour discrimination, platypus electroreception, star-nosed mole, reindeer UV; axolotl regeneration, tardigrades in space, koala fingerprints, pistol shrimp bubble; wombat cubes, sea otters, crows remember faces, seahorse dads, dolphin half-brain sleep; Greenland shark ~392 y, Ming the clam 507 y, immortal jellyfish (finale, teased in cold open)",
+    "category": "animals",
+    "chapters": [
+      "0:00 cold open",
+      "0:23 Hearts That Break the Rules",
+      "2:11 Senses We Don't Have",
+      "4:08 Bodies Built Different",
+      "6:00 Very Strange Habits",
+      "7:50 Cheating Time",
+      "9:34 outro"
+    ],
+    "visual_style": "animation-studio 16:9, one style per chapter: paper (ch1), neon (ch2), chalk (ch3), watercolor (ch4), flat deep-ocean (cold open, ch5); 20 original animal illustrations with faces, per-line info cards, chapter title cards",
+    "hook_type": "tease of the strangest fact (animal that turns back into a baby), paid off at the end",
+    "structure": "countdown/list in chapters",
+    "palette": "varies per chapter (cream/red, night violet/neon pink-cyan, chalk green/yellow, watercolour cream/orange-teal, deep navy/teal-gold)",
+    "voice": "af_bella",
+    "voice_speed": 1.02,
+    "duration_s": 593.6,
+    "privacy": "public",
+    "facts_reused_from_shorts": [
+      "octopus 3 hearts"
+    ],
+    "metricool_uuid": "3981923602634063899",
+    "publish_at": "2026-12-16T15:00:00+01:00",
+    "closing_line": "Which one surprised you the most? Tell me in the comments.",
+    "engine": "animation-studio (music and mix synthesised in numpy)",
+    "stats": {},
+    "sources": [
+      "https://www.smithsonianmag.com/science-nature/ten-wild-facts-about-octopuses-they-have-three-hearts-big-brains-and-blue-blood-7625828/",
+      "https://www.nps.gov/gaar/learn/nature/wood-frog-page-2.htm",
+      "https://giraffeconservation.org/facts-about-giraffe/how-does-a-giraffes-heart-work/",
+      "https://abcbirds.org/blog20/ten-fascinating-facts-about-hummingbirds/",
+      "https://www.nationalgeographic.com/science/article/the-mantis-shrimp-sees-like-a-satellite",
+      "https://www.amnh.org/explore/news-blogs/platypus-electroreception-hunting",
+      "https://www.nhm.ac.uk/discover/star-nosed-moles-have-a-hand-on-their-face.html",
+      "https://earthsky.org/earth/reindeer-see-a-twilight-world-in-uv-light/",
+      "https://ambystoma.uky.edu/education/19-fun-facts-cat/68-what-tissues-can-salamanders-regenerate",
+      "https://www.esa.int/Our_Activities/Human_and_Robotic_Exploration/Research/Tiny_animals_survive_exposure_to_space",
+      "https://www.pbs.org/wgbh/nova/article/koala-fingerprints",
+      "https://mentalfloss.com/article/26068/pistol-shrimp-pack-some-serious-heat",
+      "https://www.smithsonianmag.com/smart-news/scientists-have-solved-mystery-how-wombats-poop-cubes-180976898/",
+      "https://oceantoday.noaa.gov/seaotteranatomy",
+      "https://nwf.org/Magazines/National-Wildlife/2013/DecJan/Animals/Crows-Recognizing-Faces",
+      "https://oceanservice.noaa.gov/facts/seahorse.html",
+      "https://scientificamerican.com/article/meet-the-animals-that-literally-sleep-with-one-eye-open",
+      "https://www.nationalgeographic.com/animals/article/greenland-sharks-animals-science-age",
+      "https://www.nationalgeographic.com/animals/article/131116-oldest-clam-dead-ming-science-ocean-507",
+      "https://nhm.ac.uk/discover/immortal-jellyfish-secret-to-cheating-death.html"
+    ]
   }
 ]
