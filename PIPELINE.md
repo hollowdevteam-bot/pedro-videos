@@ -4,6 +4,15 @@ One run = one YouTube Short (English, vertical 1080x1920, 20–45 s), published 
 Two runs per day (two scheduled tasks): **slot A** goes live late morning / midday (10:00–14:00), **slot B** in the evening (18:30–21:00).
 Read `STRATEGY.md` and `log.json` first. Update both at the end of the run and push.
 
+## Usage economy (owner's request 2026-12-16: save Claude usage)
+- Stats (§1) are read by the **slot A run only**. Slot B skips §1 entirely and just reads log.json.
+- Fact check: stop searching once two reliable sources agree; no more than ~4 searches per video.
+- Read only the parts of `tools/animation-studio` references you need for this video (SKILL.md first, then one
+  or two reference files at most); reuse helper code from the previous videos' approach in log.json notes.
+- Review: one contact sheet (`render.js sheet` with `--draft`), one round of fixes, then the full render once.
+  Re-render the full video only if something is actually broken.
+- Keep the final report to the owner short (5 lines max).
+
 ## 0. Setup (fresh workspace)
 - Clone this repo if it is not already in the workspace (attach `hollowdevteam-bot/pedro-videos` with push access if needed).
 - `bash tools/setup.sh` (installs kokoro-onnx, soundfile, cairocffi; downloads the voice model to /tmp/kokoro).

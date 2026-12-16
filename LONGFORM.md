@@ -21,6 +21,11 @@ Goal: watch hours (the other path to the YouTube Partner Program) and much highe
   pass its raw GitHub URL as `videoThumbnailUrl` (custom thumbnails need a verified channel; if Metricool rejects
   the thumbnail, publish without it and tell the owner to verify the channel at youtube.com/verify).
 
+## Usage economy
+- Same rules as PIPELINE.md "Usage economy". Reuse illustrations and code patterns smartly: one scene template
+  per chapter, varied per fact, rather than 20 hand-built scenes. Fact checking: one strong source per fact,
+  two only when a claim is surprising. Aim to finish well under 2 hours.
+
 ## Rendering on 2 CPU cores
 - Prefer animation-studio in 16:9 (PIPELINE.md §5); render with `--draft` for reviews, full resolution once.
 - Draw each fact scene once per frame with cairo but keep static layers cached; render scenes to separate mp4 files
