@@ -12,8 +12,8 @@
     "privacy": "public (made public by owner 2026-12-15 15:35)",
     "metricool_uuid": "6194454426185517539",
     "stats": {
-      "read_on": "2026-12-15",
-      "note": "not yet published (scheduled 15:10 private); no YouTube row"
+      "read_on": "2026-12-16",
+      "note": "Metricool YTVP rows only list the 7 pre-pipeline videos (all fields empty); no row yet for this video"
     },
     "structure": "single shocking fact + bonus",
     "palette": "navy deep-sea, coral, yellow accent",
@@ -35,7 +35,10 @@
     "privacy": "public",
     "metricool_uuid": "-4127981361885724222",
     "publish_at": "2026-12-15T17:00:00+01:00",
-    "stats": {},
+    "stats": {
+      "read_on": "2026-12-16",
+      "note": "Metricool YTVP rows only list the 7 pre-pipeline videos (all fields empty); no row yet for this video"
+    },
     "structure": "comparison/scale",
     "palette": "parchment cream, teal sea, brick red + mustard accent, navy ink",
     "closing_line": "Now you know where to hide.",
@@ -60,8 +63,11 @@
     "duration_s": 28.4,
     "privacy": "public",
     "metricool_uuid": "3648115084259051023",
-    "publish_at": "2026-12-15T20:00:00+01:00",
-    "stats": {},
+    "publish_at": "2026-12-15T20:30:00+01:00",
+    "stats": {
+      "read_on": "2026-12-16",
+      "note": "Metricool YTVP rows only list the 7 pre-pipeline videos (all fields empty); no row yet for this video"
+    },
     "structure": "myth vs truth",
     "palette": "white graph paper, black ink, safety-orange accent",
     "closing_line": "Go check yours. It's still waiting for a watch.",
@@ -71,6 +77,32 @@
       "https://levistrauss.com/2017/01/12/pockets-full-history/",
       "https://www.mentalfloss.com/culture/fashion-beauty/whats-purpose-teeny-pocket-pair-blue-jeans",
       "https://www.gearpatrol.com/style/levis-vintage-clothing-1901-501-japan/"
+    ]
+  },
+  {
+    "date": "2026-12-16",
+    "file": "videos/2026-12-16-venus-spin-vs-year.mp4",
+    "title": "Can You Guess a Year on Venus? 🪐",
+    "topic": "Venus rotates once every ~243 Earth days (slowest spin of any planet) but orbits the Sun in ~225, so one spin outlasts its year; it spins backwards, so the Sun rises in the west and sets in the east",
+    "category": "space",
+    "visual_style": "night-sky/space glow (animation-studio STYLE neon): Venus character with face and sleepy lids, rolling day counter, orbit quiz with A/B/C options and 3-2-1 countdown, comparison bars, hazy Venus surface sunrise in the west, upside-down Venus outro",
+    "hook_type": "surprising number",
+    "voice": "am_fenrir",
+    "voice_speed": 1.05,
+    "duration_s": 28.6,
+    "privacy": "public",
+    "metricool_uuid": "460973442632404197",
+    "publish_at": "2026-12-16T10:00:00+01:00",
+    "stats": {},
+    "structure": "quiz (guess before the end)",
+    "palette": "deep violet night, amber-gold Venus, mint + hot-pink accents",
+    "closing_line": "Venus. The planet that does everything the wrong way round.",
+    "slot": "A",
+    "engine": "animation-studio",
+    "source": "https://science.nasa.gov/venus/facts",
+    "sources_extra": [
+      "https://coolcosmos.ipac.caltech.edu/ask/50-Does-Venus-really-spin-backwards-",
+      "https://spaceplace.nasa.gov/all-about-venus/"
     ]
   }
 ]

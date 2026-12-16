@@ -36,5 +36,7 @@ food science · physics & illusions · history of words/things · geography oddi
   focal subject in the first second (a creature, or an object given eyes and motion – drawn fresh each time, never
   a recurring mascot), and make sure the first frame already moves. Re-check after 48 h of data.
 
+- 2026-12-16 (slot A): Metricool per-video stats (YTVP) still list only the 7 pre-pipeline videos with empty fields; the 15 Dec Shorts have no rows yet (subscribers: 3). Nothing to conclude; keep the hypotheses above under test.
+
 ## What does not work
 - (no data yet)
