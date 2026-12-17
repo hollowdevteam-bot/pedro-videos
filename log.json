@@ -196,5 +196,31 @@
    "https://www.scientificamerican.com/article/why-do-clouds-float-when/",
    "https://livescience.com/planet-earth/why-do-clouds-float"
   ]
+ },
+ {
+  "date": "2026-12-17",
+  "file": "videos/2026-12-17-paper-fold-moon.mp4",
+  "title": "Fold Paper 42 Times and It Reaches the Moon 🌙",
+  "topic": "exponential doubling: a ~0.1 mm sheet folded in half 42 times would be ~440,000 km thick, past the Moon (~384,400 km); 10 folds ~10 cm, 20 folds ~100 m, 30 folds ~100 km (edge of space); in practice the record is 12 folds (Britney Gallivan, high-school student, ~1.2 km strip of paper)",
+  "category": "physics & illusions",
+  "visual_style": "kinetic typography with icons (animation-studio STYLE flat): paper-sheet character with a face folding from frame 1, Moon character, magnifier on a 0.1 mm edge, doubling layer stack with counter, stack vs coffee mug, paper tower among city buildings, Earth curve with dashed 'SPACE' line, camera climb past the Moon with km counter, THE CATCH stamp with straining sheet, trophy '12' with endless paper strip, pulsing x2 outro",
+  "hook_type": "what happens if",
+  "structure": "what would happen if",
+  "palette": "charcoal black, paper off-white, lemon yellow + electric blue accents",
+  "voice": "bm_george",
+  "voice_speed": 1.04,
+  "voice_note": "UK male, not in last 6 videos; opposite gender to previous Short (af_sarah)",
+  "duration_s": 41.8,
+  "privacy": "public",
+  "publish_at": "2026-12-17T10:00:00+01:00",
+  "closing_line": "Never underestimate doubling.",
+  "slot": "A",
+  "engine": "animation-studio (marimba/pad bed synthesised, Kokoro narration)",
+  "source": "https://www.scientificamerican.com/article/how-many-paper-folds-would-get-you-to-the-moon/",
+  "sources_extra": [
+   "https://www.guinnessworldrecords.com/news/2025/10/how-many-times-can-you-actually-fold-a-piece-of-paper-student-busts-myth",
+   "https://bigthink.com/starts-with-a-bang/paper-folding-to-the-moon/"
+  ],
+  "stats": {}
  }
 ]

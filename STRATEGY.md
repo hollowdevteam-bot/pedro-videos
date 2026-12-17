@@ -41,5 +41,7 @@ food science · physics & illusions · history of words/things · geography oddi
 - 2026-12-16 (slot B): still no per-video rows for the pipeline Shorts in Metricool; channel subscribers 3 → 6 (YTEV01, 15 → 16 Dec). Nothing to conclude per video yet.
 - Voice rotation note: when the long video sits between slot A and slot B in log.json, slot B follows the owner's rule "opposite gender to slot A" (Shorts feed alternation).
 
+- 2026-12-17 (slot A): Metricool per-video rows (YTVP/YTVV) still empty for every pipeline video; YTEV01 last value 6 subscribers (16 Dec), YTEV02 0 views on 17 Dec (lagging). Nothing to conclude yet; keep testing the hypotheses above.
+
 ## What does not work
 - (no data yet)
