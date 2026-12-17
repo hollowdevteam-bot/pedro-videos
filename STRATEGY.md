@@ -43,5 +43,25 @@ food science · physics & illusions · history of words/things · geography oddi
 
 - 2026-12-17 (slot A): Metricool per-video rows (YTVP/YTVV) still empty for every pipeline video; YTEV01 last value 6 subscribers (16 Dec), YTEV02 0 views on 17 Dec (lagging). Nothing to conclude yet; keep testing the hypotheses above.
 
+- 2026-12-17 22:23 – owner's YouTube Studio screenshot (Shorts views; Metricool still has no per-video rows):
+  | Short | published | views |
+  | Your Jeans' Tiny Pocket Isn't for Coins (myth vs truth, blueprint) | Tue 20:30 | 1.4K (was 39 after 1 h!) |
+  | Why Octopuses Hate Swimming (animal character) | Tue 15:35 | 1.2K |
+  | Can You Guess a Year on Venus? (quiz, planet with a face, big "243") | Wed 10:00 | 1.2K |
+  | Fold Paper 42 Times and It Reaches the Moon (big number, escalation) | Thu 10:00 | 925 in ~12 h |
+  | That Fluffy Cloud Weighs as Much as 100 Elephants (pixel art) | Wed 18:30 | 162 |
+  | The Closest Humans Here Are Astronauts (Point Nemo, poster) | Tue 17:00 | 79 |
+  | The Food That Outlived the Pharaohs (honey) | Thu evening | 255 after a few h (too early) |
+  Owner's older story Shorts (cartoon soldier character, big yellow captions): 795–1.4K each.
+  Reading (still small sample, but clearer):
+  1. Views can arrive late (jeans 39 → 1.4K in a day): never judge a Short before 48 h.
+  2. Winners share a **concrete, instantly graspable hook on the first frame**: a big striking number
+     ("243", "42 FOLDS"), a myth to bust, or a guess-the-answer quiz, about something familiar (jeans, paper,
+     a planet, an animal). Prefer these structures: quiz/"guess", myth vs truth, escalating number.
+  3. Losers had an abstract or hard-to-picture premise (a remote ocean point; cloud weight) and/or a long,
+     indirect title. Keep titles short and literal-curious (≤ 7 words), the premise understood in 1 second.
+  4. Visual style alone did not decide (cartoon, blueprint, neon all won); pixel art and the static poster lost
+     once each – keep testing, but avoid a static first frame.
+
 ## What does not work
 - (no data yet)
