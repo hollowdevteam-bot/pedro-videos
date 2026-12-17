@@ -223,5 +223,32 @@
   ],
   "stats": {},
   "metricool_uuid": "-2856647756581224421"
+ },
+ {
+  "date": "2026-12-17",
+  "file": "videos/2026-12-17-honey-never-spoils.mp4",
+  "title": "The Food That Outlived the Pharaohs 🍯",
+  "topic": "honey found in ancient Egyptian tombs, thousands of years old and still preserved; 3 tricks: bees fan nectar (60-80% water) to under ~20% water so sugar pulls water out of microbes, acidic pH ~3-4.5, bee enzyme (glucose oxidase) slowly makes hydrogen peroxide; catch: left open in humid air it absorbs water and can ferment",
+  "category": "food science",
+  "visual_style": "watercolour storybook (animation-studio STYLE watercolor): dark torch-lit tomb with sleeping clay pots, pot character waking with ? marks, pot opening with golden glow + HONEY letters + sunburst, 3/2/1 cards on honeycomb, bee fanning a nectar-drop character + water gauge 70%->18%, germ shrivelling on a honey pool, pH rainbow scale with honey marker and sour germs bouncing off, bee with dropper + H2O2 bubbles + fleeing germs, worried open jar in steamy humid kitchen, lid bouncing shut + stars + infinity sign",
+  "hook_type": "question",
+  "structure": "countdown/list of 3",
+  "palette": "cream watercolour paper, honey amber, sage green + terracotta accents, brown ink (dark sandstone tomb opening)",
+  "voice": "af_kore",
+  "voice_speed": 1.07,
+  "voice_note": "US female, not in last 6 videos; opposite gender to slot A (bm_george)",
+  "duration_s": 40.4,
+  "privacy": "public",
+  "publish_at": "2026-12-17T18:30:00+01:00",
+  "metricool_uuid": "4752258610880397723",
+  "closing_line": "Keep the lid on, and your honey might outlast you.",
+  "slot": "B",
+  "engine": "animation-studio (lofi bed + music box synthesised, Kokoro narration)",
+  "style_note": "watercolor also appeared in one chapter of the 16 Dec long video; not used by any of the last 4 Shorts",
+  "source": "https://www.smithsonianmag.com/science-nature/the-science-behind-honeys-eternal-shelf-life-1218690/",
+  "sources_extra": [
+   "https://askdruniverse.wsu.edu/2022/10/07/honey-last-forever/"
+  ],
+  "stats": {}
  }
 ]
